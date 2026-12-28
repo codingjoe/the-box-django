@@ -2,11 +2,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./images/logo-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./images/logo-light.svg">
-    <img alt="The Box – Signature Edition: Secure, convenient, fast & free forever!" src="./images/logo-light.svg">
+    <img alt="The Box – Signature Edition: Secure, easy, fast & free forever!" src="./images/logo-light.svg">
   </picture>
 </p>
 
-# The Box — Django Edition: Secure, convenient, fast & free forever!
+# The Box — Django Edition: Secure, easy, fast & free forever!
 
 Production ready zero-config Django deployment and development on your own hardware:
 
